@@ -1,0 +1,10 @@
+experiment: lstm_base
+dataset: data/processed/series_processed.parquet
+lookback: 40
+horizon: 1
+batch_size: 64
+hidden_size: 64
+num_layers: 2
+dropout: 0.2
+lr: 1e-3
+epochs: 50
